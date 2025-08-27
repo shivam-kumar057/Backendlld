@@ -11,3 +11,9 @@ public class BackendlldApplication {
 	}
 
 }
+// ORMs - Object Relational Mapping
+//Internally runs complex SQL queries to transact(Insert, delete , read , update)
+//these query are optimised
+//Transfrom the data to object internally
+//ORM - uses hibernate || Spring Data JPA -  one more layer of abastraction on top
+// reducing need for writing code even more
